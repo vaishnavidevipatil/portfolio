@@ -4,13 +4,14 @@ import icon from "../img/project-management.png";
 import "../styles/Skills.css";
 
 const skills = [
-  "Python", "FastAPI", "Flask", "Django",
+  "Python", "FastAPI", "Flask", 
   "ReactJS", "HTML", "CSS", "JavaScript",
-  "MySQL", "SQL", "MongoDB",
+  "MySQL", "MS Office", "MongoDB",
   "API Development", "JWT Authentication",
   "Data Visualization", "Stock Market Analysis",
   "Docker", "JSON" , "AWS", "JAVA",
-  "Git & GitHub", "Linux", "CI/CD"
+  "Git & GitHub", "Linux", "CI/CD",
+  "System Testing & RF Validation"
 ];
 
 const Skills = () => {
@@ -25,7 +26,7 @@ const Skills = () => {
           initial={{ x: "100%" }}
           animate={{ x: "-100%" }}
           transition={{
-            duration: 29,   // speed of scroll
+            duration: 30,   // speed of scroll
             repeat: Infinity,
           
             ease: "linear"
@@ -38,6 +39,37 @@ const Skills = () => {
           ))}
         </motion.ul>
       </div>
+
+      
+        {/* <div className="about-highlights">
+          <div className="highlight-card">
+            <h3>Hardware</h3>
+            <p>System Testing & RF Validation</p>
+          </div>
+
+          <div className="highlight-card">
+            <h3>Software</h3>
+            <p>Full Stack Development & REST APIs</p>
+          </div>
+          </div>
+           */}
+
+          {/* <div className="highlight-card">
+            <h3>Approach</h3>
+            <p>Problem Solving & Continuous Learning</p>
+          </div>
+        </div>
+
+        <h3 className="skills-heading">Technical Skills</h3>
+
+        <div className="skills-container">
+          {skills.map((skill) => (
+            <span className="skill-tag" key={skill}>
+              {skill}
+            </span>
+          ))}
+        </div> */}
+       
     </section>
   );
 };

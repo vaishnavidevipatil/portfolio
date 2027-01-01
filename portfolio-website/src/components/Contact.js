@@ -13,16 +13,7 @@ const Contact = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // const handleSubmit = async (e) => {
-  //   e.preventDefault();
-  //   try {
-  //     const res = await axios.post("/send-mail", formData);
-  //     alert(res.data.message);
-  //     setFormData({ name: "", email: "", message: "" });
-  //   } catch (err) {
-  //     alert("Failed to send message!");
-  //   }
-  // };
+ 
 
   const handleSubmit = async (e) => {
   e.preventDefault();
@@ -54,6 +45,10 @@ const Contact = () => {
         <form id="contact-form" className="form-horizontal" role="form" onSubmit={handleSubmit}>
           <div className="form-group">
             <div className="col-sm-12">
+              <div className="icon-container">
+                 <p><b>FEEDBACK</b></p>
+                </div>
+              {/* <p><b>FEEDBACK</b></p> */}
               <input
                 type="text"
                 className="form-control"
@@ -125,7 +120,7 @@ const Contact = () => {
             </li>
           </ul>
 
-          <h3>Follow Me</h3>
+          <h3 style={{ color: '#fff' }}>Follow Me</h3>
           <hr />
 
           <ul className="social-media-list" style={{ display: "flex", justifyContent: "center", gap: "15px" }}>

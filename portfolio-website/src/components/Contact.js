@@ -13,16 +13,7 @@ const Contact = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // const handleSubmit = async (e) => {
-  //   e.preventDefault();
-  //   try {
-  //     const res = await axios.post("/send-mail", formData);
-  //     alert(res.data.message);
-  //     setFormData({ name: "", email: "", message: "" });
-  //   } catch (err) {
-  //     alert("Failed to send message!");
-  //   }
-  // };
+ 
 
   const handleSubmit = async (e) => {
   e.preventDefault();
@@ -129,7 +120,7 @@ const Contact = () => {
             </li>
           </ul>
 
-          <h3>Follow Me</h3>
+          <h3 style={{ color: '#fff' }}>Follow Me</h3>
           <hr />
 
           <ul className="social-media-list" style={{ display: "flex", justifyContent: "center", gap: "15px" }}>
